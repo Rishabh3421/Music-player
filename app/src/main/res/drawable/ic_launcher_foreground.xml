@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer Vinyl -->
+    <path
+        android:fillColor="#111111"
+        android:pathData="M 54,20 C 35.222,20 20,35.222 20,54 C 20,72.778 35.222,88 54,88 C 72.778,88 88,72.778 88,54 C 88,35.222 72.778,20 54,20 Z" />
+
+    <!-- Vinyl Grooves Details (Subtle) -->
+    <path
+        android:strokeColor="#333333"
+        android:strokeWidth="1"
+        android:pathData="M 54,24 C 37.431,24 24,37.431 24,54 C 24,70.569 37.431,84 54,84 C 70.569,84 84,70.569 84,54 C 84,37.431 70.569,24 54,24 Z" />
+    <path
+        android:strokeColor="#333333"
+        android:strokeWidth="1"
+        android:pathData="M 54,28 C 39.64,28 28,39.64 28,54 C 28,68.36 39.64,80 54,80 C 68.36,80 80,68.36 80,54 C 80,39.64 68.36,28 54,28 Z" />
+
+    <!-- Label (Orange/Yellow) -->
+    <path
+        android:fillColor="#F69500"
+        android:pathData="M 54,38 C 45.163,38 38,45.163 38,54 C 38,62.837 45.163,70 54,70 C 62.837,70 70,62.837 70,54 C 70,45.163 62.837,38 54,38 Z" />
+
+    <!-- Label Inner Details -->
+    <path
+        android:fillColor="#C67000"
+        android:pathData="M 54,42 C 47.373,42 42,47.373 42,54 C 42,60.627 47.373,66 54,66 C 60.627,66 66,60.627 66,54 C 66,47.373 60.627,42 54,42 Z" />
+
+    <!-- Center Hole -->
+    <path
+        android:fillColor="#111111"
+        android:pathData="M 54,50 C 51.791,50 50,51.791 50,54 C 50,56.209 51.791,58 54,58 C 56.209,58 58,56.209 58,54 C 58,51.791 56.209,50 54,50 Z" />
+
+    <!-- Tonearm -->
+    <path
+        android:fillColor="#F0F0F0"
+        android:pathData="M 82.26,30.34 L 69.26,45.34 A 4,4 0 0,0 74.26,50.34 L 87.26,35.34 A 4,4 0 0,0 82.26,30.34 Z" />
+    <!-- Tonearm Pivot -->
+    <path
+        android:fillColor="#CCCCCC"
+        android:pathData="M 83.26,29.34 C 80,29.34 78,31 78,33.34 C 78,35 80,37 83.26,37 C 86,37 88.26,35 88.26,33.34 C 88.26,31 86,29.34 83.26,29.34 Z" />
+    <!-- Tonearm Center dot -->
+    <path
+        android:fillColor="#444444"
+        android:pathData="M 83.26,31.34 C 82,31.34 81,32 81,33.34 C 81,34.5 82,35.34 83.26,35.34 C 84.5,35.34 85.26,34.5 85.26,33.34 C 85.26,32 84.5,31.34 83.26,31.34 Z" />
+
+</vector>
